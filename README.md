@@ -29,4 +29,4 @@ An end-to-end data analytics project using **MySQL**, **Python**, **MS Excel**, 
 ## Recommendations
 * **Focus on High-Risk Accounts:** Target the 1,826 High-Risk customers first to protect over half (54.4%) of the revenue at risk.
 * **Convert Month-to-Month Users:** Offer contract upgrade incentives to Fiber Optic and Month-to-Month customers, where churn is highest.
-* **Support New Customers Early:** Check in with customers during their first 6 months to reduce early drop-off.
+* **Support New Customers Early:** Check in with customers during their first 6 months to reduce early drop off.
