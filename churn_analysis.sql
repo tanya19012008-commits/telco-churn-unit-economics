@@ -1,4 +1,4 @@
-CREATE USER 'churn_user'@'127.0.0.1' IDENTIFIED BY 'tanya1realme?';
+CREATE USER 'churn_user'@'127.0.0.1' IDENTIFIED BY 'my_password';
 GRANT ALL PRIVILEGES ON churn_analysis.* TO 'churn_user'@'127.0.0.1';
 FLUSH PRIVILEGES;
 -- 1.Select the database
